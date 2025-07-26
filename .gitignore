@@ -9,8 +9,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # dotenv environment files
-.env
-.env.local
 .env.*.local
 
 # OS files
@@ -24,7 +22,6 @@ build/
 out/
 
 # Optional for VSCode
-.vscode/
 
 # Coverage
 coverage/
@@ -35,3 +32,4 @@ backend/node_modules/
 
 # Next.js static export
 out/
+config.bat
